@@ -1,53 +1,57 @@
 {
-  "name": "first-intellij-react-project",
-  "version": "0.1.0",
-  "private": true,
-  "dependencies": {
-    "@testing-library/jest-dom": "^5.16.5",
-    "@testing-library/react": "^11.2.7",
-    "@testing-library/user-event": "^12.8.3",
-    "bootstrap": "^4.6.2",
-    "bootstrap-icons": "^1.10.5",
-    "immutable": "4.0.0-rc.12",
-    "prop-types": "^15.7.2",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2",
-    "react-immutable-proptypes": "^2.2.0",
-    "react-modal": "^3.16.1",
-    "react-redux": "^7.2.9",
-    "react-router-dom": "^5.3.4",
-    "react-scripts": "^5.0.1",
-    "react-transition-group": "^4.4.5",
-    "redux": "^4.2.1",
-    "redux-form": "^8.3.10",
-    "redux-logger": "^3.0.6",
-    "web-vitals": "^1.1.2"
-  },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "devDependencies": {
-    "immutable-devtools": "^0.1.5"
-  }
+	"name": "first-intellij-react-project",
+	"version": "0.1.0",
+	"private": true,
+	"dependencies": {
+		"@testing-library/jest-dom": "^5.16.5",
+		"@testing-library/react": "^11.2.7",
+		"@testing-library/user-event": "^12.8.3",
+		"bootstrap": "^4.6.2",
+		"bootstrap-icons": "^1.10.5",
+		"immutable": "^4.3.7",
+		"prop-types": "^15.7.2",
+		"react": "^17.0.2",
+		"react-dom": "^17.0.2",
+		"react-immutable-proptypes": "^2.2.0",
+		"react-modal": "^3.16.1",
+		"react-redux": "^7.2.9",
+		"react-router-dom": "^5.3.4",
+		"react-scripts": "5.0.1",
+		"react-transition-group": "^4.4.5",
+		"redux": "^4.2.1",
+		"redux-form": "^8.3.10",
+		"redux-logger": "^3.0.6",
+		"web-vitals": "^1.1.2"
+	},
+	"scripts": {
+		"start": "react-scripts start",
+		"build": "react-scripts build",
+		"test": "react-scripts test",
+		"eject": "react-scripts eject"
+	},
+	"eslintConfig": {
+		"extends": [
+			"react-app",
+			"react-app/jest"
+		]
+	},
+	"browserslist": {
+		"production": [
+			">0.2%",
+			"not dead",
+			"not op_mini all"
+		],
+		"development": [
+			"last 1 chrome version",
+			"last 1 firefox version",
+			"last 1 safari version"
+		]
+	},
+	"devDependencies": {
+		"immutable-devtools": "^0.1.5",
+		"typescript": "^4.9.5"
+	},
+	"overrides": {
+		"webpack-dev-middleware": "^7.4.6"
+	}
 }
